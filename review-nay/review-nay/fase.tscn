@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dmu4wtg2762rm"]
+
+[ext_resource type="PackedScene" uid="uid://cpw8ywswhbgyo" path="res://porta.tscn" id="1_ihpo2"]
+[ext_resource type="PackedScene" uid="uid://ss8ae6fb0pd3" path="res://jogador.tscn" id="2_udkue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qcukj"]
+size = Vector2(1214, 87)
+
+[node name="fase" type="Node2D" unique_id=726082287]
+
+[node name="porta" parent="." unique_id=461575509 instance=ExtResource("1_ihpo2")]
+position = Vector2(-276, 21)
+
+[node name="jogador" parent="." unique_id=51213206 instance=ExtResource("2_udkue")]
+position = Vector2(101, 485)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1522814465]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1918092329]
+position = Vector2(580, 617)
+shape = SubResource("RectangleShape2D_qcukj")

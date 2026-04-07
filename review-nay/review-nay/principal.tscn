@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bh02eg1rs65mf"]
+
+[ext_resource type="Script" uid="uid://dxavvgjwx0fn2" path="res://principal.gd" id="1_tr6oq"]
+
+[node name="principal" type="Control" unique_id=710909256]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tr6oq")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1497421122]
+layout_mode = 0
+offset_left = 473.0
+offset_top = 253.0
+offset_right = 704.0
+offset_bottom = 311.0
+theme_override_font_sizes/font_size = 36
+
+[node name="Button" type="Button" parent="." unique_id=1771515342]
+layout_mode = 0
+offset_left = 531.0
+offset_top = 354.0
+offset_right = 639.0
+offset_bottom = 390.0
+theme_override_font_sizes/font_size = 20
+text = "Verificar"
+
+[node name="Label" type="Label" parent="." unique_id=545978056]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 181.0
+offset_right = 768.0
+offset_bottom = 234.0
+theme_override_font_sizes/font_size = 38
+text = "Resultado da senha"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

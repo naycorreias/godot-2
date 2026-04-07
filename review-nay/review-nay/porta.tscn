@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cpw8ywswhbgyo"]
+
+[ext_resource type="Script" uid="uid://3penwrh8rewc" path="res://porta.gd" id="1_5rp3s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_setqv"]
+size = Vector2(183, 445)
+
+[node name="porta" type="Area2D" unique_id=461575509]
+script = ExtResource("1_5rp3s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=992134136]
+position = Vector2(865.5, 309)
+shape = SubResource("RectangleShape2D_setqv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1745859326]
+offset_left = 776.0
+offset_top = 87.0
+offset_right = 961.0
+offset_bottom = 531.0
+color = Color(0.43210593, 0.18776467, 0.56598943, 1)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
